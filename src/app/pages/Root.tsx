@@ -4,7 +4,7 @@ import {
   FileText, 
   Cpu, 
   BookOpen, 
-  CheckCircle, 
+  CircleCheck, 
   Download,
   Home,
   History
@@ -18,7 +18,7 @@ export default function Root() {
     { path: '/load', label: 'Загрузка', icon: FileText },
     { path: '/process', label: 'Обработка', icon: Cpu },
     { path: '/exercises', label: 'Упражнения', icon: BookOpen },
-    { path: '/validate', label: 'Валидация', icon: CheckCircle },
+    { path: '/validate', label: 'Валидация', icon: CircleCheck },
     { path: '/export', label: 'Экспорт', icon: Download },
     { path: '/history', label: 'История', icon: History },
   ];

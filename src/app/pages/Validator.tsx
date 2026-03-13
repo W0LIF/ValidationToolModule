@@ -8,7 +8,7 @@ import { Label } from '../components/ui/label';
 import { Badge } from '../components/ui/badge';
 import { calculateMetrics } from '../utils/textAnalysis';
 import { toast } from 'sonner';
-import { CheckCircle, XCircle, AlertCircle, ArrowRight } from 'lucide-react';
+import { CircleCheck, XCircle, AlertCircle, ArrowRight } from 'lucide-react';
 import { PieChart, Pie, Cell, ResponsiveContainer, Legend, Tooltip } from 'recharts';
 
 export default function Validator() {
@@ -100,7 +100,7 @@ export default function Validator() {
             </p>
           </div>
           <Button onClick={handleValidate}>
-            <CheckCircle className="w-4 h-4 mr-2" />
+            <CircleCheck className="w-4 h-4 mr-2" />
             Выполнить валидацию
           </Button>
         </CardContent>
@@ -169,7 +169,7 @@ export default function Validator() {
               <CardContent className="space-y-3">
                 <div className="flex items-center justify-between p-3 bg-green-50 rounded-lg">
                   <div className="flex items-center gap-2">
-                    <CheckCircle className="w-5 h-5 text-green-600" />
+                    <CircleCheck className="w-5 h-5 text-green-600" />
                     <span className="font-medium">True Positives</span>
                   </div>
                   <span className="text-2xl font-bold text-green-600">
@@ -262,7 +262,7 @@ export default function Validator() {
           
           <div className="flex gap-3">
             <Button onClick={handleValidate} variant="outline">
-              <CheckCircle className="w-4 h-4 mr-2" />
+              <CircleCheck className="w-4 h-4 mr-2" />
               Повторить валидацию
             </Button>
             <Button onClick={() => navigate('/export')}>

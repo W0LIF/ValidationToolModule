@@ -5,7 +5,7 @@ import {
   FileText, 
   Cpu, 
   BookOpen, 
-  CheckCircle, 
+  CircleCheck, 
   Download,
   ArrowRight
 } from 'lucide-react';
@@ -39,7 +39,7 @@ export default function Home() {
     {
       title: 'Валидация',
       description: 'Сравнение с эталонными списками и расчет метрик качества (Precision, Recall, F1)',
-      icon: CheckCircle,
+      icon: CircleCheck,
       link: '/validate',
       color: 'text-orange-600',
       bgColor: 'bg-orange-50',

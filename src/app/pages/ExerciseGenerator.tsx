@@ -7,7 +7,7 @@ import { Badge } from '../components/ui/badge';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '../components/ui/tabs';
 import { generateAllExercises } from '../utils/exerciseGenerator';
 import { toast } from 'sonner';
-import { BookOpen, CheckCircle, ArrowRight, AlertCircle, Plus, Edit, Trash2 } from 'lucide-react';
+import { BookOpen, CircleCheck, ArrowRight, AlertCircle, Plus, Edit, Trash2 } from 'lucide-react';
 import { ExerciseModal } from '../components/ExerciseModal';
 import { Exercise } from '../context/AppContext';
 
@@ -197,7 +197,7 @@ export default function ExerciseGenerator() {
                           <div className={`p-3 rounded-lg ${isCorrect(exercise.id) ? 'bg-green-50 text-green-800' : 'bg-red-50 text-red-800'}`}>
                             {isCorrect(exercise.id) ? (
                               <div className="flex items-center gap-2">
-                                <CheckCircle className="w-4 h-4" />
+                                <CircleCheck className="w-4 h-4" />
                                 <span>Правильно!</span>
                               </div>
                             ) : (
@@ -255,7 +255,7 @@ export default function ExerciseGenerator() {
                           <div className={`p-3 rounded-lg ${isCorrect(exercise.id) ? 'bg-green-50 text-green-800' : 'bg-red-50 text-red-800'}`}>
                             {isCorrect(exercise.id) ? (
                               <div className="flex items-center gap-2">
-                                <CheckCircle className="w-4 h-4" />
+                                <CircleCheck className="w-4 h-4" />
                                 <span>Правильно!</span>
                               </div>
                             ) : (
@@ -313,7 +313,7 @@ export default function ExerciseGenerator() {
                           <div className={`p-3 rounded-lg ${isCorrect(exercise.id) ? 'bg-green-50 text-green-800' : 'bg-red-50 text-red-800'}`}>
                             {isCorrect(exercise.id) ? (
                               <div className="flex items-center gap-2">
-                                <CheckCircle className="w-4 h-4" />
+                                <CircleCheck className="w-4 h-4" />
                                 <span>Правильно!</span>
                               </div>
                             ) : (
